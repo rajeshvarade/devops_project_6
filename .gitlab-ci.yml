@@ -1,0 +1,23 @@
+stages:
+  - test
+
+test_linux:
+  stage: test
+  script:
+    - echo "Linux Test"
+
+test_security:
+  stage: test
+  script:
+    - echo "Security Test"
+
+
+test_linux1:
+  stage: test
+  script:
+    - echo "Linux Test1"
+
+test_security1:
+  stage: test
+  script:
+    - echo "Security Test1"
